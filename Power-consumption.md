@@ -12,8 +12,8 @@ In the current implementation the actual energy consumption monitoring is perfor
 
 ## Reference
 
-K. Gomez, T. Rasheed, R. Riggio, D. Miorandi, I. Chlamtac and  F. Granelli
-Analysing the Energy Consumption Behaviour of WiFi Networks
+K. Gomez, T. Rasheed, R. Riggio, D. Miorandi, I. Chlamtac and  F. Granelli  
+Analysing the Energy Consumption Behaviour of WiFi Networks  
 in Proc. of IEEE GreenCom'11, Online Conference.
 
 K. Gomez, R. Riggio, D. Miorandi, I. Chlamtac and F. Granelli
