@@ -58,7 +58,7 @@ The ADRR scheduler presented in this section is implemented as part of our [QoS 
 
 ## References
 
-R. Riggio, Daniele Miorandi, and I. Chlamtac\\ 
-Airtime Deficit Round Robin (ADRR) Packet Scheduling Algorithm\\ 
+R. Riggio, Daniele Miorandi, and I. Chlamtac  
+Airtime Deficit Round Robin (ADRR) Packet Scheduling Algorithm  
 in Proc. of MeshTech 2008, Atlanta, Georgia, USA.
 
