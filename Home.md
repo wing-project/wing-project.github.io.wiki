@@ -30,7 +30,7 @@ Part of the developed software is built on top of [Roofnet](http://pdos.csail.mi
 
 *  [TBMGA](TBMGA): Tree-Based Routing in Multi-Gateway-Association based Wireless Mesh Networks.
 
-*  [Multi-radio](Multi-radio): An interference and traffic aware channel assignment (ITACA) scheme.
+*  [Channel-assignment](Channel-assignment): An interference and traffic aware channel assignment (ITACA) scheme.
 
 *  [Power Consumption](Power-consumption): A Distributed Energy Consumption Monitor for Wireless Networks.
 
