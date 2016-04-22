@@ -7,11 +7,11 @@ Our architecture performs traffic aggregation on top of the MAC layer, allowing 
 
 Our aggregation scheme concatenates several MAC Service Data Units (MSDUs) to form the data payload of a large MAC Protocol Data Unit (MPDU). The PHY header and the MAC header together with the Frame Check Sequence (FCS) are then appended in order to build the Physical Service Data Unit (PSDU). The frame format for an Aggregated MSDU (A-MSDU) is the following:
 
-{{wiki:amsdu.png|}}
+![AMSDU](https://github.com/wing-project/wing-project.github.io/blob/master/images/amsdu.png)
 
 The building blocks of the Aggregation Buffer and their relationships are sketched in the next figure.
 
-{{wiki:module_aggregator.png|}}
+![Aggregator](https://github.com/wing-project/wing-project.github.io/blob/master/images/module_aggregator.png)
 
 Incoming MAC frames are first classified according to their destination address and then fed to a different queue. Each Aggregation Buffer maintains a pool of unused queues and an hash table that associates the MAC destination addresses with the corresponding queue. Unused queues are moved from the hash table to the pool, this is done in order to alleviate the need for repeated memory allocation as neighbors come and go. For each queue, an A-MSDU is generated when either an aggregation timer is expired or a burst of optimal length can be generated.
 
@@ -35,16 +35,12 @@ According with our architecture, packets aggregation and de-aggregation is perfo
 
 The adaptive traffic aggregation scheme presented in this section is implemented as part of our [QoS Provisioning](directions/qos_provisioning) framework.
 
-
-
 ## References
 
 R. Riggio, Francesco De Pellegrini, Daniele Miorandi, Imrich Chlamtac\\
-*A traffic aggregation and differentiation scheme for enhanced QoS in IEEE 802.11-based Wireless Mesh Networks ({{:publications:comcom2008.pdf|}})*\\
-Elsevier's Computer Communications Journal, Volume 31, Issue 7, May 2008, Pages 1290-1300 
+A traffic aggregation and differentiation scheme for enhanced QoS in IEEE 802.11-based Wireless Mesh Networks\\ Elsevier's Computer Communications Journal, Volume 31, Issue 7, May 2008, Pages 1290-1300 
 
 R. Riggio, Francesco De Pellegrini, N. Scalabrino, Pan Li, Yuguang Fang, and I. Chlamtac\\ 
-*Performance of a Novel Adaptive Traffic Aggregation Scheme for Wireless Mesh Networks ({{:publications:milcom2007.pdf|}})*\\ 
+Performance of a Novel Adaptive Traffic Aggregation Scheme for Wireless Mesh Networks\\
 in Proc. of Milcom 2007, Orlando, Florida, USA.
-
 
