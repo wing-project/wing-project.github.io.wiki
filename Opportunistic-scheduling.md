@@ -10,7 +10,7 @@ Our scheme aims at providing intra-cell airtime fairness as opposed to the bandw
 
 A frame whose transmission time exceed the counter is held back until the next visit of the scheduler and the deficit counter is increased by the quantum value. The deficit counter is decreased by the expected transmission time of each frame being served. The building blocks the scheduler and their relationships are sketched in the next figure.
 
-{{:wiki:module_fairbuffer.png|}}
+![Fairbuffer](https://github.com/wing-project/wing-project.github.io/blob/master/images/module_fairbuffer.png)
 
 Incoming frames are first classified according to the destination address and then fed to a suitable buffer queue. The A-DRR scheduler exploits the ETX metric in order to estimate the channel time spent serving each nonempty queue. 
 
