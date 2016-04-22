@@ -24,20 +24,19 @@ Part of the developed software is built on top of [Roofnet](http://pdos.csail.mi
 
 *  [Adaptive traffic aggregation](Adaptive-traffic-aggregation): A packet concatenation scheme capable of boosting the voice capacity of the network.
 
-*  [Opportunistic scheduling](directions/opportunistic_scheduling): An opportunistic scheduler addressing the *IEEE 802.11 performance anomaly*.
+*  [Opportunistic scheduling](Opportunistic-scheduling): An opportunistic scheduler addressing the *IEEE 802.11 performance anomaly*.
 
-*  [QoS Provisioning](directions/qos_provisioning): A DiffServ framework providing soft QoS bounds over wireless mesh networks.
+*  [QoS Provisioning](QoS-provisioning): A DiffServ framework providing soft QoS bounds over wireless mesh networks.
 
-*  [TBMGA](directions/tbmga): Tree-Based Routing in Multi-Gateway-Association based Wireless Mesh Networks.
+*  [TBMGA](TBMGA): Tree-Based Routing in Multi-Gateway-Association based Wireless Mesh Networks.
 
-*  [Multi-radio](directions/channel_assignment): An interference and traffic aware channel assignment (ITACA) scheme.
+*  [Multi-radio](Multi-radio): An interference and traffic aware channel assignment (ITACA) scheme.
 
-*  [TUNEGreen](directions/power_consumption): A Distributed Energy Consumption Monitor for Wireless Networks.
+*  [Power Consumption](Power-consumption): A Distributed Energy Consumption Monitor for Wireless Networks.
 
 *  [Publications](publications): Papers describing the achieved results.
 
 ## Main Features
-
 
 *  **Multi-radio support.** Multiple radio interfaces support delivers improved spatial reuse and enhanced system throughput. An interference and traffic aware channel assignment algorithm is used in order to dynamically assign the operating frequencies.
 
@@ -69,4 +68,3 @@ Part of the developed software is built on top of [Roofnet](http://pdos.csail.mi
 *  [Roberto Riggio](roberto.riggio@create-net.org)
 
 *  [Karina Gomez](karina.gomez@create-net.org)
-
