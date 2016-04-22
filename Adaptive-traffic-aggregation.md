@@ -35,15 +35,12 @@ According with our architecture, packets aggregation and de-aggregation is perfo
 
 The adaptive traffic aggregation scheme presented in this section is implemented as part of our [QoS Provisioning](directions/qos_provisioning) framework.
 
-
-
 ## References
 
 R. Riggio, Francesco De Pellegrini, Daniele Miorandi, Imrich Chlamtac\\
-*A traffic aggregation and differentiation scheme for enhanced QoS in IEEE 802.11-based Wireless Mesh Networks ({{:publications:comcom2008.pdf|}})*\\
-Elsevier's Computer Communications Journal, Volume 31, Issue 7, May 2008, Pages 1290-1300 
+A traffic aggregation and differentiation scheme for enhanced QoS in IEEE 802.11-based Wireless Mesh Networks\\ Elsevier's Computer Communications Journal, Volume 31, Issue 7, May 2008, Pages 1290-1300 
 
 R. Riggio, Francesco De Pellegrini, N. Scalabrino, Pan Li, Yuguang Fang, and I. Chlamtac\\ 
-*Performance of a Novel Adaptive Traffic Aggregation Scheme for Wireless Mesh Networks ({{:publications:milcom2007.pdf|}})*\\ 
+Performance of a Novel Adaptive Traffic Aggregation Scheme for Wireless Mesh Networks\\
 in Proc. of Milcom 2007, Orlando, Florida, USA.
 
