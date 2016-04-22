@@ -1,28 +1,17 @@
 # Journals and magazines
 
-Karina Gomez, Dejene Boru, Roberto Riggio, Tinku Rasheed, Daniele Miorandi, and Fabrizio Granelli  
-Measurement-based modelling of power consumption at wireless access network gateways  
-Comput. Netw. 56, 10 (July 2012), 2506-2521. DOI=http://dx.doi.org/10.1016/j.comnet.2012.03.028
+Karina Gomez, Dejene Boru, Roberto Riggio, Tinku Rasheed, Daniele Miorandi, and Fabrizio Granelli, "Measurement-based modelling of power consumption at wireless access network gateways", Comput. Netw. 56, 10 (July 2012), 2506-2521. DOI=http://dx.doi.org/10.1016/j.comnet.2012.03.028
 
-Roberto Riggio, Tinku Rasheed, Stefano Testi, Fabrizio Granelli, and Imrich Chlamtac  
-Interference and traffic aware channel assignment in WiFi-based wireless mesh networks  
-Ad Hoc Netw. 9, 5 (July 2011), 864-875. DOI=http://dx.doi.org/10.1016/j.adhoc.2010.09.012
+Roberto Riggio, Tinku Rasheed, Stefano Testi, Fabrizio Granelli, and Imrich Chlamtac, "Interference and traffic aware channel assignment in WiFi-based wireless mesh networks", Ad Hoc Netw. 9, 5 (July 2011), 864-875. DOI=http://dx.doi.org/10.1016/j.adhoc.2010.09.012
 
-F. Granelli, Roberto Riggio, Tinku Rasheed, Daniele Miorandi
-WING/WORLD: An Open Experimental Toolkit for the Design and Deployment of IEEE 802.11-Based Wireless Mesh Networks Testbeds
-Eurasip Journal on Wireless Communications and Networking, Vol 2010, Article ID 730198, 17 pages, 2010. 
+F. Granelli, Roberto Riggio, Tinku Rasheed, Daniele Miorandi, "WING/WORLD: An Open Experimental Toolkit for the Design and Deployment of IEEE 802.11-Based Wireless Mesh Networks Testbeds", Eurasip Journal on Wireless Communications and Networking, Vol 2010, Article ID 730198, 17 pages, 2010. 
 
-R. Riggio, N. Scalabrino, D. Miorandi, F. Granelli, Y. Fang, E. Gregori, I. Chlamtac
-Hardware and Software Solutions for Wireless Mesh Network Testbeds 
-IEEE Communication Magazine, Volume 46, Issue 6, June 2008, Pages 156-162
+R. Riggio, N. Scalabrino, D. Miorandi, F. Granelli, Y. Fang, E. Gregori, I. Chlamtac, "Hardware and Software Solutions for Wireless Mesh Network Testbeds", IEEE Communication Magazine, Volume 46, Issue 6, June 2008, Pages 156-162
 
-R. Riggio, Daniele Miorandi, Francesco De Pellegrini, Fabrizio Granelli, Imrich Chlamtac
-A Knowledge Plane for Wireless Mesh Networks 
-Ad Hoc & Sensor Wireless Networks, Volume 5, Issue 3-4, June 2008, Pages 293 - 311
+R. Riggio, Daniele Miorandi, Francesco De Pellegrini, Fabrizio Granelli, Imrich Chlamtac, "A Knowledge Plane for Wireless Mesh Networks 
+Ad Hoc & Sensor Wireless Networks", Volume 5, Issue 3-4, June 2008, Pages 293 - 311
 
-R. Riggio, Francesco De Pellegrini, Daniele Miorandi, Imrich Chlamtac
-A traffic aggregation and differentiation scheme for enhanced QoS in IEEE 802.11-based Wireless Mesh Networks
-Elsevier's Computer Communications Journal, Volume 31, Issue 7, May 2008, Pages 1290-1300 
+R. Riggio, Francesco De Pellegrini, Daniele Miorandi, Imrich Chlamtac, "A traffic aggregation and differentiation scheme for enhanced QoS in IEEE 802.11-based Wireless Mesh Networks", Elsevier's Computer Communications Journal, Volume 31, Issue 7, May 2008, Pages 1290-1300 
 
 # Conferences and workshops
 
