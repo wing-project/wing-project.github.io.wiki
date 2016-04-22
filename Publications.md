@@ -1,12 +1,12 @@
 # Journals and magazines
 
-K. Gomez, D. Borub, R. Riggio, T. Rasheed, D. Miorandi, and F. Granelli 
-Measurement–based modelling of power consumption at wireless access network gateways 
-Elsevier Computer Networks. Available online 18 April 2012, ISSN 1389-1286, 10.1016/j.comnet.2012.03.028.
+Karina Gomez, Dejene Boru, Roberto Riggio, Tinku Rasheed, Daniele Miorandi, and Fabrizio Granelli  
+Measurement-based modelling of power consumption at wireless access network gateways  
+Comput. Netw. 56, 10 (July 2012), 2506-2521. DOI=http://dx.doi.org/10.1016/j.comnet.2012.03.028
 
-R. Riggio, T. Rasheed, S. Testi, F. Granelli and I. Chlamtac
-Interference and Traffic Aware Channel Assignment in WiFi–based Wireless Mesh Networks 
-Elsevier Ad Hoc Networks doi:10.1016/j.physletb.2003.10.071
+Roberto Riggio, Tinku Rasheed, Stefano Testi, Fabrizio Granelli, and Imrich Chlamtac  
+Interference and traffic aware channel assignment in WiFi-based wireless mesh networks  
+Ad Hoc Netw. 9, 5 (July 2011), 864-875. DOI=http://dx.doi.org/10.1016/j.adhoc.2010.09.012
 
 F. Granelli, Roberto Riggio, Tinku Rasheed, Daniele Miorandi
 WING/WORLD: An Open Experimental Toolkit for the Design and Deployment of IEEE 802.11-Based Wireless Mesh Networks Testbeds
