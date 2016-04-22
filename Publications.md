@@ -1,8 +1,8 @@
 # Journals and magazines
 
-Karina Gomez, Dejene Boru, Roberto Riggio, Tinku Rasheed, Daniele Miorandi, and Fabrizio Granelli, "Measurement-based modelling of power consumption at wireless access network gateways", Comput. Netw. 56, 10 (July 2012), 2506-2521. DOI=http://dx.doi.org/10.1016/j.comnet.2012.03.028
+Karina Gomez, Dejene Boru, Roberto Riggio, Tinku Rasheed, Daniele Miorandi, and Fabrizio Granelli, "Measurement-based modelling of power consumption at wireless access network gateways", Comput. Netw. 56, 10 (July 2012), 2506-2521. 
 
-Roberto Riggio, Tinku Rasheed, Stefano Testi, Fabrizio Granelli, and Imrich Chlamtac, "Interference and traffic aware channel assignment in WiFi-based wireless mesh networks", Ad Hoc Netw. 9, 5 (July 2011), 864-875. DOI=http://dx.doi.org/10.1016/j.adhoc.2010.09.012
+Roberto Riggio, Tinku Rasheed, Stefano Testi, Fabrizio Granelli, and Imrich Chlamtac, "Interference and traffic aware channel assignment in WiFi-based wireless mesh networks", Ad Hoc Netw. 9, 5 (July 2011), 864-875. 
 
 F. Granelli, Roberto Riggio, Tinku Rasheed, Daniele Miorandi, "WING/WORLD: An Open Experimental Toolkit for the Design and Deployment of IEEE 802.11-Based Wireless Mesh Networks Testbeds", Eurasip Journal on Wireless Communications and Networking, Vol 2010, Article ID 730198, 17 pages, 2010. 
 
