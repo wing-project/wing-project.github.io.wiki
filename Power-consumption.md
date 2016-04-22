@@ -1,4 +1,4 @@
-# TUNEGreen: A Distributed Energy Consumption Monitor for Wireless Networks
+# Distributed Energy Consumption Monitor for Wireless Networks
 
 TUNEGreen is a distributed energy consumption monitoring system capable of gathering and processing power consumption data of a variety of wireless networking devices (e.g. access points, wireless routers, etc.), as well as of correlating such information with data on the status (in terms of CPU, memory load, and network traffic generated/received/relayed). The TUNEGreen real-time energy consumption monitoring capabilities can be used to understand how and where power is consumed in a simple star-shaped network based on IEEE 802.11.
 
