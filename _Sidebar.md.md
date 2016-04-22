@@ -2,5 +2,5 @@
 * [Home](Home)
 
 **Research Directions**
-* [Adaptive traffic aggregation](directions_traffic_aggregation)
+* [Adaptive traffic aggregation](Adaptive-traffic-aggregation)
 
