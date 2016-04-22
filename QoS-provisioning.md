@@ -9,22 +9,15 @@ Our prioritization scheme exploits the DiffServ framework in order to allow clas
 
 The overall architecture of the traffic prioritization scheme is sketched in the next figure.
 
-{{:wiki:architecture.png?500|}}
+![Architecture](https://github.com/wing-project/wing-project.github.io/blob/master/images/architecture.png)
 
 Network traffic entering a mesh router is classified by DSCP code and then fed to a suitable queue. Traffic differentiating is provided by means of a Deficit Weighted Round Robin (DWRR) scheduler which pulls packets from buffers, according to some input weights. The aggregation buffer has been modified in order to exploit the A-DRR scheduling policy.
-
-
-
-
-
-
 
 ## Implementation details
 
 Our DiffServ framework is implemented on top of [Roofnet](http://pdos.csail.mit.edu/roofnet/), an experimental IEEE 802.11-based WMN deployed at Cambridge, Massachusetts (USA) by the Massachusetts Institute of Technology (MIT). Roofnet routes packets using a modified version of DSR called SrcRR exploiting ETX as routing metric. Routing is implemented using the Click modular router. We have extended the default Roofnet configuration by implementing the additional elements responsible for packet aggregation and scheduling. 
 
 Scheduling elements:
-
 
 *  **ADWRRSched**.  Schedules packets according to the airtime deficit weighted round robin policy. The inputs usually come from Queues or other pull schedulers.
 
@@ -36,23 +29,20 @@ Scheduling elements:
 
 Buffer elements:
 
-
 *  **Aggregator**. Concatenates multiple MAC PDUs. Buffers can be polled in using either the ADRR or the DRR disciplines.
 
 *  **DeAggregator**. Expects aggregated packets as input. Splits incoming packets.
 
 *  **FairBuffer**. Incoming packets are classified according to their Ethernet destination address and fed to a buffer. Buffers can be polled in using either the ADRR or the DRR disciplines.
 
-
-
 ## References
 
 R. Riggio, Francesco De Pellegrini, Daniele Miorandi, Imrich Chlamtac\\
-*A traffic aggregation and differentiation scheme for enhanced QoS in IEEE 802.11-based Wireless Mesh Networks ({{:publications:comcom2008.pdf|}})*\\
+A traffic aggregation and differentiation scheme for enhanced QoS in IEEE 802.11-based Wireless Mesh Networks\
 Elsevier's Computer Communications Journal, Volume 31, Issue 7, May 2008, Pages 1290-1300 
 
 R. Riggio, Francesco De Pellegrini, N. Scalabrino, Pan Li, Yuguang Fang, and I. Chlamtac\\ 
-*Performance of a Novel Adaptive Traffic Aggregation Scheme for Wireless Mesh Networks ({{:publications:milcom2007.pdf|}})*\\ 
+Performance of a Novel Adaptive Traffic Aggregation Scheme for Wireless Mesh Networks \\ 
 in Proc. of Milcom 2007, Orlando, Florida, USA.
 
 
