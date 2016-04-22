@@ -3,4 +3,4 @@
 
 **Research Directions**
 * [Adaptive traffic aggregation](Adaptive-traffic-aggregation)
-
+* [Opportunistic scheduling](Opportunistic-scheduling)
