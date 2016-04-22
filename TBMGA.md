@@ -10,4 +10,4 @@ the traffic between multiple gateways.
 
 ## Implementation
 
-The TBMGA implementation for NS-2 can be downloaded [here](https://github.com/wing-project/wing-project.github.io/blob/master/downloads/TBMGA.NS-2.zip)
+The TBMGA implementation for NS-2 can be downloaded [here](https://github.com/wing-project/wing-project.github.io/blob/master/downloads/TBMGA.NS-2.zip).
