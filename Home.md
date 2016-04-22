@@ -22,7 +22,7 @@ Part of the developed software is built on top of [Roofnet](http://pdos.csail.mi
 ## Research directions
 
 
-*  [Adaptive traffic aggregation](directions/traffic_aggregation): A packet concatenation scheme capable of boosting the voice capacity of the network.
+*  [Adaptive traffic aggregation](directions_traffic_aggregation): A packet concatenation scheme capable of boosting the voice capacity of the network.
 
 *  [Opportunistic scheduling](directions/opportunistic_scheduling): An opportunistic scheduler addressing the *IEEE 802.11 performance anomaly*.
 
