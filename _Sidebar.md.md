@@ -5,3 +5,4 @@
 * [Adaptive traffic aggregation](Adaptive-traffic-aggregation)
 * [Opportunistic scheduling](Opportunistic-scheduling)
 * [QoS Provisioning](QoS-provisioning)
+* [TBMGA](TBMGA)
