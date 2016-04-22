@@ -7,3 +7,4 @@
 * [QoS Provisioning](QoS-provisioning)
 * [TBMGA](TBMGA)
 * [Channel assignment](Channel-assignment)
+* [Power consumption](Power-consumption)
