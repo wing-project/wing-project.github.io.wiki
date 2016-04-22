@@ -60,13 +60,7 @@ Part of the developed software is built on top of [Roofnet](http://pdos.csail.mi
 
 *  **Embedded VoIP service.** WING supports out of the box VoIP functionalities that can be exploited by the end-users using any VoIP client (mobile handsets with WiFi capabilities are also supported, e.g., Nokia E-Series, RIM Blackberry, and Apples iPhone). 
  
-## Mailing lists
-
-
-*  [wing](http://diana.create-net-ml.org/cgi-bin/mailman/listinfo/wing), for both users and developers.
-
 ## Contacts
-
 
 *  [Daniele Miorandi](daniele.miorandi@create-net.org) (Project Manager)
 
