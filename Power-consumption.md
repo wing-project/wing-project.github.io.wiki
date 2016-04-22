@@ -16,7 +16,7 @@ K. Gomez, T. Rasheed, R. Riggio, D. Miorandi, I. Chlamtac and  F. Granelli
 Analysing the Energy Consumption Behaviour of WiFi Networks  
 in Proc. of IEEE GreenCom'11, Online Conference.
 
-K. Gomez, R. Riggio, D. Miorandi, I. Chlamtac and F. Granelli
-TUNEGreen: A Distributed Energy Consumption Monitor for Wireless Networks
-in Proc. of WoWMoM 2011.
+K. Gomez, R. Riggio, D. Miorandi, I. Chlamtac and F. Granelli  
+TUNEGreen: A Distributed Energy Consumption Monitor for Wireless Networks  
+in Proc. of IEEE WoWMoM 2011.
 
