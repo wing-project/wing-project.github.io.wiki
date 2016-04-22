@@ -6,3 +6,4 @@
 * [Opportunistic scheduling](Opportunistic-scheduling)
 * [QoS Provisioning](QoS-provisioning)
 * [TBMGA](TBMGA)
+* [Channel assignment](Channel-assignment)
