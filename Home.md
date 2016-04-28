@@ -58,13 +58,3 @@ Part of the developed software is built on top of [Roofnet](http://pdos.csail.mi
 *  **Fast provisioning.** The self-configuring mesh backhaul allows for drop-in network coverage only when/where needed. In case of a fully outdoor deployment, no additional equipment needs to be installed on the end-user side. WING is an excellent plug-in solution in existing and less reliable WiFi deployments.
 
 *  **Embedded VoIP service.** WING supports out of the box VoIP functionalities that can be exploited by the end-users using any VoIP client (mobile handsets with WiFi capabilities are also supported, e.g., Nokia E-Series, RIM Blackberry, and Apples iPhone). 
- 
-## Contacts
-
-*  [Daniele Miorandi](daniele.miorandi@create-net.org) (Project Manager)
-
-*  [Tinku Rasheed](tinku.rasheed@create-net.org)
-
-*  [Roberto Riggio](roberto.riggio@create-net.org)
-
-*  [Karina Gomez](karina.gomez@create-net.org)
