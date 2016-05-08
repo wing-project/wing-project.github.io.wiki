@@ -1,5 +1,7 @@
 **Project information**
 * [Home](Home)
+* [System design and features](design) 
+* [Downloads](downloads)
 
 **Using WING**
 * [OpenWRT](wing-for-openwrt)
