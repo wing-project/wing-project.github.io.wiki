@@ -22,7 +22,7 @@ Please note that, like the default OpenWrt images, our firmware does not sets a 
 
 A clone of the official OpenWRT repository can be checked out using
 
-    git clone git://github.com/rriggio/openwrt.git
+    git clone https://github.com/wing-project/wing-openwrt.git
     
 This repository includes the Wing packages feed and a set of patches for the wireless drivers (tested only on the ath5k and ath9k drivers) adding support for frame injection at arbitrary rates in both 11abg and 11n modes.
 
