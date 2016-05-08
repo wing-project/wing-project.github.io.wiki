@@ -7,10 +7,6 @@ Part of the developed software is built on top of [Roofnet](http://pdos.csail.mi
 
 *  [System design and features](design/testbed). A detailed description of the system architecture and components.
 
-*  [Wing for OpenWRT](software/embedded): How to build and run WING on an embedded platform using [OpenWRT](http://openwrt.org/). 
-
-*  [Wing for desktop Linux](software/notebook): How to build and run Wing on a generic Linux machine (e.g. your laptop). You will need a set a PCs each of them equipped with a WiFi card supported by the [madwifi](http://madwifi-project.org/wiki/Compatibility) driver.
-
 *  [Click modular router](software/click). Packages for the Click Modular Router.
 
 *  [OpenWRT](software/openwrt). Packages for OpenWRT (Development branch).
@@ -19,8 +15,12 @@ Part of the developed software is built on top of [Roofnet](http://pdos.csail.mi
 
 *  [Links on wireless mesh networking](links). Misc links on wireless mesh networking.
 
-## Research directions
+## Using Wing
 
+* [OpenWRT](wing-for-openwrt): How to build and run WING on an embedded platform using [OpenWRT](http://openwrt.org/). 
+* [Desktop](wing-for-desktop): How to build and run Wing on a generic Linux machine (e.g. your laptop). You will need a set a PCs each of them equipped with a WiFi card supported by the [madwifi](http://madwifi-project.org/wiki/Compatibility) driver.
+
+## Research directions
 
 *  [Adaptive traffic aggregation](Adaptive-traffic-aggregation): A packet concatenation scheme capable of boosting the voice capacity of the network.
 
