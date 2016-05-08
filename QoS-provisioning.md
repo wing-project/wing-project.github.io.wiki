@@ -46,8 +46,3 @@ Performance of a Novel Adaptive Traffic Aggregation Scheme for Wireless Mesh Net
 in Proc. of Milcom 2007, Orlando, Florida, USA.
 
 
-## License
-
-Code is released under a BSD license.
-
-
