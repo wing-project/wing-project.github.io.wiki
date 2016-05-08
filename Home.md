@@ -31,15 +31,39 @@ Part of the developed software is built on top of [Roofnet](http://pdos.csail.mi
 
 *  [Publications](publications): Papers describing the achieved results.
 
-## Main Features
+## Features
 
-*  **Multi-radio support.** Multiple radio interfaces support delivers improved spatial reuse and enhanced system throughput. An interference and traffic aware channel assignment algorithm is used in order to dynamically assign the operating frequencies.
+### Multi-radio support
 
-*  **Auto-configuration.** No need of configuration, mesh boxes works out of the box. WING nodes automatically detect whether they are relays or gateways. The node auto-configures itself as gateway if an IP address can be obtained using DHCP over one of its interfaces. 
+Multiple radio interfaces support delivers improved spatial reuse and enhanced system throughput. An interference and traffic aware channel assignment algorithm is used in order to dynamically assign the operating frequencies.
 
-*  **Three-tiers architecture.** Internet connectivity is provided by the Mesh Gateways using either wired or wireless links. This is useful in three-tiers architectures where the gateways are connected to a bandwidth aggregation point using point-to-multipoint wireless links, Currently supported technologies are: WiFi, WiMax, and UMTS.
 
-*  **QoS Support.** WING implements several QoS enhancements aimed at improving the voice capacity of the system and at providing performance isolation among competing flows in noisy environments. Traffic differentiation is provided by means of a multi-queue system based on the DiffServ framework.
+
+### Auto-configuration
+
+WING nodes can automatically detect if they are relays or gateways. The node auto-configures itself as gateway if an IP address can be obtained using DHCP over one the supported uplink backends. Currently the following uplink technologies are supported:
+
+
+*  Wired, Ethernet. The *eth0* interface is the default uplink technology used by the WING nodes. Power-over-Ethernet is supported for streamlined outdoor deployment.
+
+*  Wireless, IEEE 802.11. In dual radio setups the second wireless interface can be configured in client mode and used to implement a three tiers architecture. Some manual intervention may be required in order to configured the network SSID and the WPA/WEP key.
+
+*  Wireless, UMTS. On boards equipped with a UMTS/CDMA modem a 3G network can be used as uplink technology. At the moment only the Huawei E169 UMTS Modem (USB interface) is supported. Some manual configuration may be required in order to configure the provider specific parameters.
+
+### Three-tiers architecture
+
+Internet connectivity is provided by the Mesh Gateways using either wired or wireless links. This is useful in three-tiers architectures where the gateways are connected to a bandwidth aggregation point using point-to-multipoint wireless links, Currently supported technologies are: WiFi, WiMax, and UMTS.
+
+### QoS Support
+
+WING implements several QoS enhancements aimed at improving the voice capacity of the system and at providing performance isolation among competing flows in noisy environments. Traffic differentiation is provided by means of a multi-queue system based on the [DiffServ](http://en.wikipedia.org/wiki/Differentiated_services) framework. The Per-Hop Behavior (PHB) must be specified by the source by encoding a 6-bit value—called the Differentiated Services Code Point (DSCP)—into the 8-bit Differentiated Services (DS) field of the IP packet header. The following treatment is then applied by the mesh routers:
+
+| DSCP (decimal) | PHB     | Weights | Description                                                                 | Applications | 
+| -------------- | ---     | ------- | -----------                                                                 | ------------ | 
+| 0              | Default | 1       | opportunistic link scheduling                                               | Any          | 
+| 10             | AF21    | 2       | Traffic aggregation and opportunistic link scheduling (non delay-sensitive) | Streaming    | 
+| 34             | AF41    | 4       | Traffic aggregation and opportunistic link scheduling (delay sensitive)     | VoIP         | 
+
 
 ## Scenarios
 
