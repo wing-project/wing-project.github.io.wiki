@@ -4,6 +4,5 @@ Multi-Radio Multi-Channel IEEE 802.11-based Wireless Mesh Networks have recently
 
 ## Implementation
 
-The Multi-Radio extension and the ITACA implementation for NS-2 (v.33) can be downloaded [here](http://www.wing-project.org/downloads/ns2/ITACA.NS-2.rar).
-
+The Multi-Radio extension and the ITACA implementation for NS-2 (v.33) can be downloaded [here](http://www.wing-project.org/downloads/ITACA.NS-2.zip).
 
