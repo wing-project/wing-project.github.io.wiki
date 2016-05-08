@@ -1,6 +1,6 @@
 **Project information**
 * [Home](Home)
-* [System design and features](design) 
+* [Testbed](testbed) 
 * [Downloads](downloads)
 
 **Using WING**
