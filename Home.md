@@ -4,6 +4,12 @@ WING started as a 3 years research project on Wireless Mesh Networks, sponsored 
 
 Part of the developed software is built on top of [Roofnet](http://pdos.csail.mit.edu/roofnet/doku.php), an experimental 802.11b/g mesh network developed by the [MIT CSAIL](http://csail.mit.edu/). WING extends the original project by adding support for multiple radio interfaces, WCETT routing metric, and autonomic channel assignment. All the developed software modules have been released under a BSD License and are made fully available to the research community.
 
+The following picture sketches the overall wireless mesh router architecture.
+
+![Architecture](https://github.com/wing-project/wing-project.github.io/blob/master/images/router_architecture.png)
+
+As it can be seen from the picture, the node supports multiple backhauling technologies (Wired, WiFi, and UMTS). The software can seamlessly switch from one backhaul link the the other. However, due to the use of Network Address Translation (NAT) techniques at the mesh gateway, existing connections exploiting statefull protocols, such as TCP, are terminated when the backhaul link is switched. Routing software is implemented using the [Click](http://www.read.cs.ucla.edu/click/) modular router.
+
 ## Important Links
 
 *  [System design and features](design). A detailed description of the system architecture and components.
