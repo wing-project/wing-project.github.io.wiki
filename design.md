@@ -9,9 +9,9 @@ Notwithstanding the fact that the PCEngines processor boards are based on the x8
 
 The following picture sketches the overall wireless mesh router architecture.
 
-{{:wiki:router_architecture.png?500|}}
+![Architecture](https://github.com/wing-project/wing-project.github.io/blob/master/images/router_architecture.png)
 
-As it can be seen from the picture, the node supports multiple backhauling technologies (Wired, WiFi, and UMTS). The software can seamlessly switch from one backhaul link the the other. However, due to the use of Network Address Translation (NAT) techniques at the mesh gateway, existing connections exploiting stateful protocols, such as TCP, are terminated when the backhaul link is switched. Routing software is implemented using the [Click](http://www.read.cs.ucla.edu/click/) modular router.
+As it can be seen from the picture, the node supports multiple backhauling technologies (Wired, WiFi, and UMTS). The software can seamlessly switch from one backhaul link the the other. However, due to the use of Network Address Translation (NAT) techniques at the mesh gateway, existing connections exploiting statefull protocols, such as TCP, are terminated when the backhaul link is switched. Routing software is implemented using the [Click](http://www.read.cs.ucla.edu/click/) modular router.
 
 ## Features
 
@@ -40,11 +40,11 @@ Internet connectivity is provided by the Mesh Gateways using either wired or wir
 
 WING implements several QoS enhancements aimed at improving the voice capacity of the system and at providing performance isolation among competing flows in noisy environments. Traffic differentiation is provided by means of a multi-queue system based on the [DiffServ](http://en.wikipedia.org/wiki/Differentiated_services) framework. The Per-Hop Behavior (PHB) must be specified by the source by encoding a 6-bit value—called the Differentiated Services Code Point (DSCP)—into the 8-bit Differentiated Services (DS) field of the IP packet header. The following treatment is then applied by the mesh routers:
 
- | DSCP (decimal) | PHB     | Weights | Description                                                                 | Applications | 
- | -------------- | ---     | ------- | -----------                                                                 | ------------ | 
- | 0              | Default | 1       | opportunistic link scheduling                                               | Any          | 
- | 10             | AF21    | 2       | Traffic aggregation and opportunistic link scheduling (non delay-sensitive) | Streaming    | 
- | 34             | AF41    | 4       | Traffic aggregation and opportunistic link scheduling (delay sensitive)     | VoIP         | 
+| DSCP (decimal) | PHB     | Weights | Description                                                                 | Applications | 
+| -------------- | ---     | ------- | -----------                                                                 | ------------ | 
+| 0              | Default | 1       | opportunistic link scheduling                                               | Any          | 
+| 10             | AF21    | 2       | Traffic aggregation and opportunistic link scheduling (non delay-sensitive) | Streaming    | 
+| 34             | AF41    | 4       | Traffic aggregation and opportunistic link scheduling (delay sensitive)     | VoIP         | 
 
 # Testbed
 
@@ -64,16 +64,3 @@ Operating system and application are stored on a 1 GB Compact Flash card for the
 Connectivity is provided by 2 Ethernet channels, 2/4 miniPCI slots (PCEngines/Gateworks) and one serial port. PCEngines ALIX/WRAP boards are equipped with two Mikrotik R52 WiFi IEEE 802.11a/b/g cards based on the Atheros AR2412 chipset. Gateworks boards are equipped with either two Ubiquiti SR71-A WiFi IEEE 802.11a/b/g/n cards based on the Atheros AR9160 chipset or two Mikrotik R52 WiFi IEEE 802.11a/b/g cards based on the Atheros AR2412 chipset.
 
 On both the PCEngines and the Gateworks platform both interfaces builds and maintains the multi-hop wireless backhaul. One interface can be configured either in either Client or in Master mode. The former configuration allows the node to share an already available WiFi connection with the entire WMN while the latter configuration is used to provide a standard IEEE 802.11 Access Point. Single interface setups are also supported, however, in this case the same wireless interface manages the multi-hop wireless backhaul and provides access the end-users. Dual and single NIC nodes can coexists in the same network. 
-
-## Testbed
-
-
-*  6 PCEngines [ALIX](hardware/alix) 2C2. Indoor dual radio mesh router.
-
-*  4 PCEngines [WRAP](hardware/wrap) 1E. Indoor dual radio mesh router.
-
-*  3 PCEngines [ALIX](hardware/ptmp) 2C2. Outdoor point-to-multipoint wireless distribution system.
-
-*  5 Gateworks [GW2358-4](hardware/gw2358). Indoor multi-channel mesh router exploiting the Ubiquiti SR71-A WiFi IEEE 802.11a/b/g/n cards.
-
-*  6 Gateworks [GW2358-4](hardware/gw2358). Indoor multi-channel mesh router exploiting the Mikrotik R52 WiFi IEEE 802.11a/b/g cards.
