@@ -4,16 +4,11 @@ WING started as a 3 years research project on Wireless Mesh Networks, sponsored 
 
 Part of the developed software is built on top of [Roofnet](http://pdos.csail.mit.edu/roofnet/doku.php), an experimental 802.11b/g mesh network developed by the [MIT CSAIL](http://csail.mit.edu/). WING extends the original project by adding support for multiple radio interfaces, WCETT routing metric, and autonomic channel assignment. All the developed software modules have been released under a BSD License and are made fully available to the research community.
 
+## Important Links
 
-*  [System design and features](design/testbed). A detailed description of the system architecture and components.
+*  [System design and features](design). A detailed description of the system architecture and components.
 
-*  [Click modular router](software/click). Packages for the Click Modular Router.
-
-*  [OpenWRT](software/openwrt). Packages for OpenWRT (Development branch).
-
-*  [Downloads](software/downloads). Software released by the Wing project.
-
-*  [Links on wireless mesh networking](links). Misc links on wireless mesh networking.
+*  [Downloads](downloads). Software released by the Wing project.
 
 ## Using Wing
 
