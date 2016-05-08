@@ -54,7 +54,7 @@ Variables and data structure exploited by both algorithms are the following:
 
 ## Implementation details
 
-The ADRR scheduler presented in this section is implemented as part of our [QoS Provisioning](directions/qos_provisioning) framework.
+The ADRR scheduler presented in this section is implemented as part of our [QoS Provisioning](QoS-provisioning) framework.
 
 ## References
 
