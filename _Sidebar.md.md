@@ -1,9 +1,9 @@
 **Project information**
 * [Home](Home)
 * [Testbed](testbed) 
-* [Downloads](downloads)
 
 **Using WING**
+* [Downloads](downloads)
 * [OpenWRT](wing-for-openwrt)
 * [Desktop](wing-for-desktop)
 
