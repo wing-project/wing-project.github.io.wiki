@@ -12,6 +12,7 @@ As it can be seen from the picture, the node supports multiple backhauling techn
 
 ## Using Wing
 
+* [Downloads](downloads): all the software released by the Wing-Project
 * [OpenWRT](wing-for-openwrt): How to build and run WING on an embedded platform using [OpenWRT](http://openwrt.org/). 
 * [Desktop](wing-for-desktop): How to build and run Wing on a generic Linux machine (e.g. your laptop). You will need a set a PCs each of them equipped with a WiFi card supported by the [madwifi](http://madwifi-project.org/wiki/Compatibility) driver.
 
