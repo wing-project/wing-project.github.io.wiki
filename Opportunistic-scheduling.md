@@ -48,9 +48,9 @@ and the pseudo-code of the dequeue process:
 
 Variables and data structure exploited by both algorithms are the following:
 
-    * *QueuePool*, Array containing currently backlogged queues
-    * *Q*, Quantum value
-    * *DCi*, Deficit counter for queue i
+1. **QueuePool**, Array containing currently backlogged queues
+2. **Q**, Quantum value
+3. **DCi**, Deficit counter for queue i
 
 ## Implementation details
 
