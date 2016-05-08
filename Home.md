@@ -10,12 +10,6 @@ The following picture sketches the overall wireless mesh router architecture.
 
 As it can be seen from the picture, the node supports multiple backhauling technologies (Wired, WiFi, and UMTS). The software can seamlessly switch from one backhaul link the the other. However, due to the use of Network Address Translation (NAT) techniques at the mesh gateway, existing connections exploiting statefull protocols, such as TCP, are terminated when the backhaul link is switched. Routing software is implemented using the [Click](http://www.read.cs.ucla.edu/click/) modular router.
 
-## Important Links
-
-*  [System design and features](design). A detailed description of the system architecture and components.
-
-*  [Downloads](downloads). Software released by the Wing project.
-
 ## Using Wing
 
 * [OpenWRT](wing-for-openwrt): How to build and run WING on an embedded platform using [OpenWRT](http://openwrt.org/). 
