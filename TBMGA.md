@@ -7,7 +7,3 @@ routing.
 
 TBMGA switches the point of attachment of an active source-serviced gateway depending on a global metric estimated based on the average queue length and expected availability at the Internet gateway. The protocol is evaluated using simulations and we observe that the proposed scheme is able to efficiently balance
 the traffic between multiple gateways.
-
-## Implementation
-
-The TBMGA implementation for NS-2 can be downloaded [here](http://www.wing-project.org/downloads/TBMGA.NS-2.zip).
