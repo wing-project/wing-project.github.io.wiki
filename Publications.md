@@ -74,17 +74,3 @@ in Proc. of TRIDENTCOM 2007, Orlando, Florida, USA.
 R. Riggio, N. Scalabrino, D. Miorandi, G. Iacovoni, I. Chlamtac, and E. Gregori 
 Performance Measurements of Multimedia Flows over a WiFi-based Mesh Network 
 in Proc. of MediaWiN 2006, Athens, Greece.
-
-# Traffic traces
-
-| Conference/Journal          | Download                                                                                                   |
-|-----------------------------|------------------------------------------------------------------------------------------------------------|
-| SASN 2009                   | [sasn09.tar.gz (2 Mb)](http:www.wing-project.org/downloads/traces/sasn09.tar.gz)                           |
-| WinMee 2009                 | [winmee09.tar.gz (159 Mb)](http:www.wing-project.org/downloads/traces/winmee09.tar.gz)                     |
-| Computer Communication 2008 | [comcom08.tar.gz (608 Mb)](http:www.wing-project.org/downloads/traces/comcom08.tar.gz)                     |
-| MeshTech 2008               | [meshtech08.tar.gz (7 Mb)](http:www.wing-project.org/downloads/traces/meshtech08.tar.gz)                   |
-| Milcom 2007                 | [milcom07.tar.gz (500 Mb)](http:www.wing-project.org/downloads/traces/milcom07.tar.gz)                     |
-| Tridentcom 2007             | [tridentcom07_janus.tar.gz (7 Mb)](http:www.wing-project.org/downloads/traces/tridentcom07_janus.tar.gz)   |
-| Tridentcom 2007             | [tridentcom07_wimax.tar.gz (730 Mb)](http:www.wing-project.org/downloads/traces/tridentcom07_wimax.tar.gz) |
-| MediaWin 2005               | [mediawin06.tar.gz (10 Mb)](http:www.wing-project.org/downloads/traces/mediawin06.tar.gz)                  |
-
